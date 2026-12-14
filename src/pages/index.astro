@@ -23,19 +23,23 @@ a{color:inherit}
 nav{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1.5px solid #0a0a0a}
 nav .nav-inner{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-size:11px;font-weight:800;letter-spacing:2px}
 nav a{text-decoration:none}
-nav a.active{border-bottom:3px solid #FFD60A}
+nav a.active{border-bottom:3px solid #FF2E93}
 .container{max-width:1100px;margin:0 auto;padding:24px 24px 48px}
 .ticker{border:1.5px solid #0a0a0a;border-radius:999px;padding:10px 16px;font-size:12px;font-weight:700;margin-bottom:24px}
 .ticker b{color:#FF2E93;letter-spacing:2px;font-size:10px;margin-right:8px}
 .hero-grid{display:grid;grid-template-columns:1.6fr 0.7fr;gap:24px;margin-bottom:24px}
-.hero{border:1.5px solid #0a0a0a;border-radius:16px;overflow:hidden;text-decoration:none;display:block;background:#fff}
-.hero img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#111}
-.hero .hero-text{padding:20px}
+.hero{border:1.5px solid #0a0a0a;border-radius:16px;overflow:hidden;text-decoration:none;display:grid;grid-template-columns:0.85fr 1.15fr;background:#fff}
+.hero img{width:100%;height:100%;aspect-ratio:2/3;object-fit:cover;object-position:50% 0%;display:block;background:#0a2a6b}
+.hero .hero-text{padding:24px 20px;display:flex;flex-direction:column;justify-content:center}
 .kicker{font-size:10px;font-weight:900;letter-spacing:2px;color:#FF2E93;text-transform:uppercase}
-.hero h2{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:34px;line-height:1.05;letter-spacing:-1px;margin:8px 0}
+.hero h2{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:32px;line-height:1.05;letter-spacing:-1px;margin:8px 0}
 .hero p{font-size:13px;line-height:1.5;opacity:0.75}
 .hero .byline{font-size:11px;font-weight:800;letter-spacing:1px;margin-top:12px}
-.hero .btn{display:inline-block;background:#0a0a0a;color:#fff;border-radius:999px;padding:9px 16px;font-size:10px;font-weight:900;letter-spacing:1px;margin-top:14px}
+.hero .btn{display:inline-block;background:#0a0a0a;color:#fff;border-radius:999px;padding:9px 16px;font-size:10px;font-weight:900;letter-spacing:1px;margin-top:14px;align-self:flex-start}
+.hero .stat{display:flex;gap:16px;margin-top:14px}
+.hero .stat div{font-size:11px;font-weight:800;letter-spacing:1px}
+.hero .stat b{display:block;font-size:20px;color:#FF2E93}
+.hero .stat b.blue{color:#38B6FF}
 .rail h3{font-size:11px;font-weight:900;letter-spacing:2px;border-bottom:1.5px solid #0a0a0a;padding-bottom:8px;margin-bottom:12px}
 .rail a{display:block;text-decoration:none;padding:10px 0;border-bottom:1px solid #ddd}
 .rail a b{display:block;font-size:14px;line-height:1.3}
@@ -44,17 +48,16 @@ nav a.active{border-bottom:3px solid #FFD60A}
 .follow a{border:1.5px solid #0a0a0a;border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-weight:700}
 .follow a small{display:block;font-size:10px;letter-spacing:2px;opacity:0.5;font-weight:800}
 .section-label{margin:48px 0 8px;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;opacity:0.5}
-.section-title{font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:900;letter-spacing:-1px;line-height:1;margin-bottom:16px}
-.pink{color:#FF2E93}.blue{color:#38B6FF}.yellow{color:#FFD60A}
+.section-title{font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:900;letter-spacing:-1px;line-height:1;margin-bottom:16px;color:#0a0a0a;border-bottom:1.5px solid #0a0a0a;padding-bottom:12px}
+.section-title::before{content:"";display:block;width:32px;height:4px;background:#FF2E93;margin-bottom:10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-bottom:24px}
-.deportes-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:24px}
-.text-card{border:1.5px solid #0a0a0a;border-radius:16px;padding:20px;text-decoration:none;display:block;background:#fff}
-.text-card h3{font-family:'Playfair Display',Georgia,serif;font-size:22px;line-height:1.15;margin:8px 0}
-.text-card p{font-size:13px;line-height:1.5;opacity:0.75}
+.deportes-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.deportes-list .card img{width:100%;height:auto;display:block;background:#111}
 .card{border:1.5px solid #0a0a0a;border-radius:16px;overflow:hidden;text-decoration:none;display:block;background:#fff;transition:transform 0.15s}
 .card:hover{transform:translateY(-2px)}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#111}
-.card-black{background:#0a0a0a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;letter-spacing:1px;aspect-ratio:16/10}
+.card.poster img{aspect-ratio:27/40;object-fit:cover;object-position:center center}
+.card.tall img{aspect-ratio:3/4;object-fit:cover;object-position:center 20%}
 .card-info{padding:12px 14px}
 .card-title{font-weight:800;font-size:14px;margin-bottom:2px}
 .card-sub{font-size:12px;opacity:0.6;line-height:1.3}
@@ -66,7 +69,7 @@ nav a.active{border-bottom:3px solid #FFD60A}
 .host p{font-size:13px;line-height:1.6;opacity:0.8;max-width:600px;margin:0 auto 16px}
 .host a{display:inline-block;border:1.5px solid #fff;border-radius:999px;padding:10px 18px;text-decoration:none;font-weight:800;font-size:11px;letter-spacing:1px}
 footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:10px;letter-spacing:2px;margin-top:48px}
-@media(max-width:700px){.masthead h1{font-size:32px}.hero-grid{grid-template-columns:1fr}.follow{grid-template-columns:1fr}.deportes-list{grid-template-columns:1fr}.hero h2{font-size:28px}.section-title{font-size:26px}}
+@media(max-width:700px){.masthead h1{font-size:32px}.hero-grid{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.hero img{aspect-ratio:16/10;object-position:center 25%}.follow{grid-template-columns:1fr}.deportes-list{grid-template-columns:1fr}.hero h2{font-size:28px}.section-title{font-size:26px}}
 </style>
 </head>
 <body>
@@ -81,19 +84,20 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
 <div class="ticker"><b>ÚLTIMO</b> Darryl Strawberry habla de los jóvenes de los Mets</div>
 
 <div class="hero-grid">
-  <a class="hero" href="https://www.instagram.com/reel/DgLm3fRJI7p/" target="_blank">
-    <img src="/reyes-hero.png" alt="José Reyes - Uno se queda, los dos es imposible" />
+  <a class="hero" href="https://www.instagram.com/reel/Dg43V_sKOTg/" target="_blank">
+    <img src="/mets-jovenes.png" alt="Darryl Strawberry y los jóvenes de los Mets" />
     <div class="hero-text">
-      <div class="kicker">Entrevista exclusiva · Deportes</div>
-      <h2>José Reyes: “Uno se queda, los dos es imposible”</h2>
-      <p>Brett Baty o Mark Vientos, Skubal y los Mets. La entrevista completa de Panamera Media Co con José Reyes en Nueva York.</p>
-      <div class="byline">Por Javier Mera Sevilla · Panamera Media Co</div>
+      <div class="kicker">Última entrevista · Deportes</div>
+      <h2>Darryl Strawberry y los jóvenes de los Mets</h2>
+      <p>Ewing y Benge, los dos jóvenes que los Mets aseguraron antes del lockout. La entrevista completa de Panamera Media Co con Darryl Strawberry en Nueva York.</p>
+      <div class="stat"><div><b>8 años / $95M</b>Ewing</div><div><b class="blue">8 años / $130M</b>Benge</div></div>
+      <div class="byline">Por Javier Mera Sevilla · Panamera Media Co · 13 dic 2026</div>
       <div class="btn">▶ VER ENTREVISTA</div>
     </div>
   </a>
   <div class="rail">
     <h3>LO ÚLTIMO</h3>
-    <a href="https://www.instagram.com/reel/Dg43V_sKOTg/" target="_blank"><b>Darryl Strawberry y los jóvenes de los Mets</b><span>Ewing 8 años / $95M · Benge 8 años / $130M</span></a>
+    <a href="https://www.instagram.com/reel/DgLm3fRJI7p/" target="_blank"><b>José Reyes: “Uno se queda, los dos es imposible”</b><span>Brett Baty o Mark Vientos</span></a>
     <a href="/menudo"><b>Menudo 50 años concierto</b><span>50 años después, Menudo nos enseña a soñar otra vez</span></a>
     <a href="/romantico"><b>Alex Eugenio — El Romántico</b><span>Candelario EP · Out Now</span></a>
     <a href="https://youtu.be/cWgfwy2hAO4" target="_blank"><b>Anthony Ippolito — I Play Rocky</b><span>Hamptons · Breakthrough Performer Award</span></a>
@@ -108,25 +112,39 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
 </div>
 
 <div id="deportes" class="section-label">Panamera Media Co — Deportes / Sports</div>
-<div class="section-title"><span class="pink">DEPORTES</span> <span class="blue">SPORTS</span></div>
+<div class="section-title">Deportes</div>
 <div class="deportes-list">
- <a class="text-card" href="https://www.instagram.com/reel/Dg43V_sKOTg/" target="_blank">
-   <div class="kicker">Mets · 13 dic 2026</div>
-   <h3>Darryl Strawberry y los jóvenes de los Mets</h3>
-   <p>Ewing 8 años / $95M · Benge 8 años / $130M · Ver en Instagram →</p>
+ <a class="card" href="https://www.instagram.com/reel/Dg43V_sKOTg/" target="_blank">
+   <img src="/mets-jovenes.png" alt="Darryl Strawberry y los jóvenes de los Mets" />
+   <div class="card-info">
+     <div><span class="badge">METS · 13 DIC 2026</span></div>
+     <div class="card-title">Darryl Strawberry y los jóvenes de los Mets</div>
+     <div class="card-sub">Ewing 8 años / $95M · Benge 8 años / $130M · Ver en Instagram →</div>
+   </div>
  </a>
- <a class="text-card" href="https://www.instagram.com/reel/Dg0HEfLqnBM/" target="_blank">
-   <div class="kicker">Mets · 11 dic 2026</div>
-   <h3>Darryl Strawberry: El lockout es real</h3>
-   <p>¿Se juega béisbol en 2027? · Ver en Instagram →</p>
+ <a class="card" href="https://www.instagram.com/reel/Dg0HEfLqnBM/" target="_blank">
+   <img src="/strawberry-lockout.png" alt="Darryl Strawberry: El lockout es real" />
+   <div class="card-info">
+     <div><span class="badge">METS · 11 DIC 2026</span></div>
+     <div class="card-title">Darryl Strawberry: El lockout es real</div>
+     <div class="card-sub">¿Se juega béisbol en 2027? · Ver en Instagram →</div>
+   </div>
+ </a>
+ <a class="card" href="https://www.instagram.com/reel/DgLm3fRJI7p/" target="_blank">
+   <img src="/reyes-hero.png" alt="José Reyes - Uno se queda, los dos es imposible" />
+   <div class="card-info">
+     <div><span class="badge">METS · 25 NOV 2026</span></div>
+     <div class="card-title">José Reyes: “Uno se queda, los dos es imposible”</div>
+     <div class="card-sub"><b>Brett Baty</b> o <b>Mark Vientos</b>, Skubal y los Mets · Ver en Instagram →</div>
+   </div>
  </a>
 </div>
 <a class="more-btn" href="/deportes">VER TODO DEPORTES →</a>
 
 <div id="musica" class="section-label">Panamera Media Co — New Music / Nueva Música</div>
-<div class="section-title"><span class="pink">NEW</span> <span class="blue">MUSIC</span> <span class="yellow">NEW ARTISTS</span></div>
+<div class="section-title">New Music</div>
 <div class="grid">
- <a class="card" href="/menudo" style="border-color:#FF2E93">
+ <a class="card" href="/menudo">
    <img src="/menudo-1.png" alt="Menudo 50 años concierto - 50 años después, Menudo nos enseña a soñar otra vez" />
    <div class="card-info">
      <div><span class="badge">NEW • MENUDO 50 AÑOS</span></div>
@@ -134,7 +152,7 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
      <div class="card-sub">50 años después, Menudo nos enseña a soñar otra vez</div>
    </div>
  </a>
- <a class="card" href="/romantico" style="border-color:#FF2E93">
+ <a class="card" href="/romantico">
    <img src="/romantico_candelario.png" alt="Romántico - Alex Eugenio" />
    <div class="card-info">
      <div><span class="badge">NEW MUSIC • BOLERO PUNK</span></div>
@@ -142,7 +160,7 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
      <div class="card-sub">Candelario EP • Out Now • El Romántico de la Perla</div>
    </div>
  </a>
- <a class="card" href="/silvana-estrada">
+ <a class="card tall" href="/silvana-estrada">
    <img src="/thumb_1024_1.jpg" alt="Silvana Estrada - Photo: Jesus Soto Fuentes" />
    <div class="card-info">
      <div><span class="badge">BITACORA</span></div>
@@ -153,9 +171,9 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
 </div>
 
 <div id="cine" class="section-label">34th Hamptons International Film Festival · Festival de Venecia 2026</div>
-<div class="section-title"><span class="pink">CINE</span> <span class="blue">EN</span> <span class="yellow">SU IDIOMA</span></div>
+<div class="section-title">Cine en su idioma</div>
 <div class="grid">
- <a class="card" href="https://youtu.be/cWgfwy2hAO4" target="_blank" style="border-color:#FF2E93">
+ <a class="card" href="https://youtu.be/cWgfwy2hAO4" target="_blank">
    <img src="https://img.youtube.com/vi/cWgfwy2hAO4/hqdefault.jpg" alt="Anthony Ippolito" />
    <div class="card-info">
      <div><span class="badge">NEW • INTERVIEW</span></div>
@@ -177,10 +195,10 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
      <div class="card-sub">34th Hamptons International Film Festival</div>
    </div>
  </a>
- <a class="card" href="/the-grid-unplugged" style="border-color:#38B6FF">
-   <img src="/the-grid-unplugged-poster.png" alt="The Grid Unplugged" style="object-fit:cover !important; object-position:center top !important; padding:0 !important; background:#111 !important; aspect-ratio:16/10 !important;" />
+ <a class="card poster" href="/the-grid-unplugged">
+   <img src="/the-grid-unplugged-poster.png" alt="The Grid Unplugged" />
    <div class="card-info">
-     <div><span class="badge" style="background:#38B6FF">NEW • DOCUMENTARY</span></div>
+     <div><span class="badge">NEW • DOCUMENTARY</span></div>
      <div class="card-title">The Grid Unplugged — Film Coverage</div>
      <div class="card-sub">34th Hamptons International Film Festival • World Premiere</div>
    </div>
@@ -188,7 +206,7 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
 </div>
 
 <div id="sesiones" class="section-label">Panamera Media Co — Sesiones en Vivo</div>
-<div class="section-title"><span class="pink">SESIONES</span> <span class="blue">EN</span> <span class="yellow">VIVO</span></div>
+<div class="section-title">Sesiones en Vivo</div>
 <div class="grid">
  <a class="card" href="https://www.youtube.com/watch?v=gDpzAbgRVvw" target="_blank">
    <img src="https://img.youtube.com/vi/gDpzAbgRVvw/maxresdefault.jpg" alt="Martin Lagares" />
@@ -198,7 +216,7 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
    </div>
  </a>
  <a class="card" href="#">
-   <img src="/kat-rigoni.png" alt="Kat Rigoni - Mexican Actress" style="object-position:center 20%" />
+   <img src="/kat-rigoni-card.png" alt="Kat Rigoni - Mexican Actress" />
    <div class="card-info">
      <div class="card-title">Kat Rigoni - Mexican Actress</div>
      <div class="card-sub">Podcast Entrevista</div>
