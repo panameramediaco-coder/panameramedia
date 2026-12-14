@@ -50,8 +50,8 @@ nav a.active{border-bottom:3px solid #FF2E93}
 .section-label{margin:48px 0 8px;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;opacity:0.5}
 .section-title{font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:900;letter-spacing:-1px;line-height:1;margin-bottom:16px;color:#0a0a0a;border-bottom:1.5px solid #0a0a0a;padding-bottom:12px}
 .section-title::before{content:"";display:block;width:32px;height:4px;background:#FF2E93;margin-bottom:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-bottom:24px}
-.deportes-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-bottom:24px;align-items:start}
+.deportes-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px;align-items:start}
 .deportes-list .card img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block;background:#111}
 .card{border:1.5px solid #0a0a0a;border-radius:16px;overflow:hidden;text-decoration:none;display:block;background:#fff;transition:transform 0.15s}
 .card:hover{transform:translateY(-2px)}
@@ -79,7 +79,7 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
   <div class="tagline">El deporte de Nueva York, <b>en tu idioma.™</b> — música y cine también.</div>
   <div class="meta"><span>Lunes, 14 de diciembre de 2026 · Nueva York</span><span><a href="https://www.instagram.com/panameramediaco" target="_blank">@panameramediaco</a></span><span><a href="/contact">CONTACT →</a></span></div>
 </div>
-<nav><div class="nav-inner"><a href="/deportes">DEPORTES</a><a href="/musica">MÚSICA</a><a href="/cine">CINE</a><a href="/#sesiones">SESIONES EN VIVO</a><a href="/#javier">JAVIER MERA SEVILLA</a></div></nav>
+<nav><div class="nav-inner"><a href="/deportes">DEPORTES</a><a href="/#musica">MÚSICA</a><a href="/#cine">CINE</a><a href="/#sesiones">SESIONES EN VIVO</a><a href="/#javier">JAVIER MERA SEVILLA</a></div></nav>
 <div class="container">
 <div class="ticker"><b>ÚLTIMO</b> Darryl Strawberry habla de los jóvenes de los Mets</div>
 
@@ -153,7 +153,7 @@ footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:1
    </div>
  </a>
  <a class="card" href="/romantico">
-   <img src="/romantico_candelario.png" alt="Romántico - Alex Eugenio" />
+   <img src="/romantico_candelario.png" alt="Romántico - Alex Eugenio" style="object-position:70% center" />
    <div class="card-info">
      <div><span class="badge">NEW MUSIC • BOLERO PUNK</span></div>
      <div class="card-title">Romántico — Alex Eugenio</div>
