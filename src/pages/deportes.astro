@@ -6,55 +6,92 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Deportes — Panamera Media Co</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Archivo:wght@400;700;800;900&display=swap" rel="stylesheet" />
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:-apple-system,Inter,Helvetica,Arial,sans-serif;background:#fff;color:#0a0a0a}
-.breaking{background:#0a0a0a;color:#fff;text-align:center;padding:8px 16px;font-size:10px;font-weight:800;letter-spacing:2px}
-.container{max-width:800px;margin:0 auto;padding:24px 24px 48px}
-.section-label{margin:48px 0 8px;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;opacity:0.5}
-.section-title{font-size:28px;font-weight:900;letter-spacing:-1.5px;line-height:0.9;margin-bottom:16px}
+body{font-family:'Archivo',-apple-system,Helvetica,Arial,sans-serif;background:#fff;color:#0a0a0a}
+a{color:inherit}
+.topbar-black{background:#0a0a0a;color:#fff;text-align:center;padding:8px 16px;font-size:10px;font-weight:800;letter-spacing:2px}
+.masthead{max-width:1100px;margin:0 auto;padding:28px 24px 8px;text-align:center;border-bottom:1.5px solid #0a0a0a}
+.masthead h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:44px;letter-spacing:-1px;line-height:1}
+.masthead h1 a{text-decoration:none;color:#0a0a0a}
+.masthead .tagline{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:15px;margin-top:8px}
+.masthead .tagline b{border-bottom:3px solid #FFD60A}
+.masthead .meta{margin-top:12px;font-size:10px;letter-spacing:2px;font-weight:800;opacity:0.6;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.masthead .meta a{text-decoration:none}
+nav{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1.5px solid #0a0a0a}
+nav .nav-inner{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-size:11px;font-weight:800;letter-spacing:2px}
+nav a{text-decoration:none}
+nav a.active{border-bottom:3px solid #FFD60A}
+.container{max-width:1100px;margin:0 auto;padding:24px 24px 48px}
+.section-label{margin:24px 0 8px;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;opacity:0.5}
+.section-title{font-family:'Playfair Display',Georgia,serif;font-size:36px;font-weight:900;letter-spacing:-1px;line-height:1;margin-bottom:8px}
+.section-sub{font-size:14px;line-height:1.5;opacity:0.75;margin-bottom:24px}
 .pink{color:#FF2E93}.blue{color:#38B6FF}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:24px}
-.card{border:1.5px solid #0a0a0a;border-radius:16px;overflow:hidden;text-decoration:none;color:#0a0a0a;display:block;background:#fff;transition:transform 0.15s}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.card{border:1.5px solid #0a0a0a;border-radius:16px;overflow:hidden;text-decoration:none;display:block;background:#fff;transition:transform 0.15s}
 .card:hover{transform:translateY(-2px)}
 .card img{width:100%;height:auto;display:block;background:#111}
-.card-info{padding:12px 14px}
-.card-title{font-weight:800;font-size:14px;margin-bottom:2px}
-.card-sub{font-size:12px;opacity:0.6;line-height:1.3}
-@media(max-width:700px){.grid{grid-template-columns:1fr}.section-title{font-size:24px}}
+.card-info{padding:14px}
+.kicker{font-size:10px;font-weight:900;letter-spacing:2px;color:#FF2E93;text-transform:uppercase}
+.card-title{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:20px;line-height:1.15;margin:8px 0}
+.card-sub{font-size:12px;opacity:0.6;line-height:1.4}
+.card-btn{display:inline-block;background:#0a0a0a;color:#fff;border-radius:999px;padding:9px 16px;font-size:10px;font-weight:900;letter-spacing:1px;margin-top:12px}
+.more-btn{display:inline-flex;border:1.5px solid #0a0a0a;border-radius:999px;padding:10px 18px;text-decoration:none;font-weight:800;font-size:11px;letter-spacing:1px;margin-bottom:24px}
+footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:10px;letter-spacing:2px;margin-top:48px}
+@media(max-width:700px){.masthead h1{font-size:32px}.grid{grid-template-columns:1fr}.section-title{font-size:28px}}
 </style>
 </head>
 <body>
-<div class="breaking">PANAMERA MEDIA CO • EL PANAMERA 2026</div>
+<div class="topbar-black">PANAMERA MEDIA CO • EL PANAMERA 2026</div>
+<div class="masthead">
+  <h1><a href="/">PANAMERA MEDIA CO</a></h1>
+  <div class="tagline">El deporte de Nueva York, <b>en tu idioma.™</b> — música y cine también.</div>
+  <div class="meta"><span>Lunes, 14 de diciembre de 2026 · Nueva York</span><span><a href="https://www.instagram.com/panameramediaco" target="_blank">@panameramediaco</a></span><span><a href="/contact">CONTACT →</a></span></div>
+</div>
+<nav><div class="nav-inner"><a href="/deportes" class="active">DEPORTES</a><a href="/#musica">MÚSICA</a><a href="/#cine">CINE</a><a href="/#sesiones">SESIONES EN VIVO</a><a href="/#javier">JAVIER MERA SEVILLA</a></div></nav>
 <div class="container">
-<div class="section-label">PANAMERA MEDIA CO — DEPORTES / SPORTS</div>
+<div class="section-label">Panamera Media Co — Deportes / Sports</div>
 <div class="section-title"><span class="pink">DEPORTES</span> <span class="blue">SPORTS</span></div>
+<div class="section-sub">Entrevistas exclusivas de Panamera Media Co — solo entrevistas, en persona, en Nueva York. Haz clic en VER EN INSTAGRAM para ver la entrevista completa.</div>
 <div class="grid">
-<a class="card" href="https://www.instagram.com/reel/Dg43V_sKOTg/" target="_blank">
-<img src="/mets-jovenes.png" alt="Darryl Strawberry y los jóvenes de los Mets" />
-<div class="card-info">
-<div class="card-title">Darryl Strawberry y los jóvenes de los Mets</div>
-<div class="card-sub">13 dic 2026 • Ewing 8 años / $95M • Benge 8 años / $130M • Ver en Instagram</div>
+  <a class="card" href="https://www.instagram.com/reel/Dg43V_sKOTg/" target="_blank">
+    <img src="/mets-jovenes.png" alt="Darryl Strawberry y los jóvenes de los Mets" />
+    <div class="card-info">
+      <div class="kicker">Mets · 13 dic 2026</div>
+      <div class="card-title">Darryl Strawberry y los jóvenes de los Mets</div>
+      <div class="card-sub">Ewing 8 años / $95M • Benge 8 años / $130M</div>
+      <div class="card-btn">▶ VER EN INSTAGRAM →</div>
+    </div>
+  </a>
+  <a class="card" href="https://www.instagram.com/reel/Dg0HEfLqnBM/" target="_blank">
+    <img src="/strawberry-lockout.png" alt="Darryl Strawberry: El lockout es real" />
+    <div class="card-info">
+      <div class="kicker">Mets · 11 dic 2026</div>
+      <div class="card-title">Darryl Strawberry: El lockout es real</div>
+      <div class="card-sub">¿Se juega béisbol en 2027?</div>
+      <div class="card-btn">▶ VER EN INSTAGRAM →</div>
+    </div>
+  </a>
+  <a class="card" href="https://www.instagram.com/reel/DgLm3fRJI7p/" target="_blank">
+    <img src="/reyes-hero.png" alt="José Reyes - Uno se queda, los dos es imposible" />
+    <div class="card-info">
+      <div class="kicker">Mets · 25 nov 2026</div>
+      <div class="card-title">José Reyes: Uno se queda, los dos es imposible</div>
+      <div class="card-sub">Brett Baty o Mark Vientos • Skubal y los Mets</div>
+      <div class="card-btn">▶ VER EN INSTAGRAM →</div>
+    </div>
+  </a>
 </div>
-</a>
-<a class="card" href="https://www.instagram.com/reel/Dg0HEfLqnBM/" target="_blank">
-<img src="/strawberry-lockout.png" alt="Darryl Strawberry: El lockout es real" />
-<div class="card-info">
-<div class="card-title">Darryl Strawberry: El lockout es real</div>
-<div class="card-sub">11 dic 2026 • ¿Se juega béisbol en 2027? • Ver en Instagram</div>
+<a class="more-btn" href="/">← INICIO</a>
 </div>
-</a>
-<a class="card" href="https://www.instagram.com/reel/DgLm3fRJI7p/" target="_blank">
-<img src="/reyes.png" alt="José Reyes - Uno se queda, los dos es imposible" />
-<div class="card-info">
-<div class="card-title">José Reyes: Uno se queda, los dos es imposible</div>
-<div class="card-sub">25 nov 2026 • Baty o Vientos • Skubal y los Mets • Ver en Instagram</div>
-</div>
-</a>
-</div>
-<div style="margin-bottom:16px">
-<a href="/" style="display:inline-flex;border:1.5px solid #0a0a0a;border-radius:999px;padding:10px 18px;text-decoration:none;color:#0a0a0a;font-weight:800;font-size:11px;letter-spacing:1px">← INICIO</a>
-</div>
-</div>
+<footer>
+ <div style="margin-bottom:16px">
+   <a href="/contact" style="display:inline-flex;border:1.5px solid #0a0a0a;border-radius:999px;padding:10px 18px;text-decoration:none;font-weight:800;font-size:11px;letter-spacing:1px">BOOKING / SERVICES → Javier@panameramedia.com</a>
+ </div>
+ <div style="font-size:10px;letter-spacing:2px;opacity:0.5">PANAMERA MEDIA CO © 2026 — <a href="https://podcasts.apple.com/us/podcast/panamera-sesiones/id6790205633">Apple Podcast</a> • <a href="https://youtube.com/@panameramedia?si=hf0mOT_ff-5h3fqb">YouTube</a> • <a href="https://www.instagram.com/panameramediaco">@panameramediaco</a> • <a href="/contact" style="font-weight:800">CONTACT</a></div>
+</footer>
 </body>
 </html>
