@@ -1,1 +1,89 @@
-
+---
+---
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Música — Panamera Media Co</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Archivo:wght@400;700;800;900&display=swap" rel="stylesheet" />
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Archivo',-apple-system,Helvetica,Arial,sans-serif;background:#fff;color:#0a0a0a}
+a{color:inherit}
+.topbar-black{background:#0a0a0a;color:#fff;text-align:center;padding:8px 16px;font-size:10px;font-weight:800;letter-spacing:2px}
+.masthead{max-width:1100px;margin:0 auto;padding:28px 24px 8px;text-align:center;border-bottom:1.5px solid #0a0a0a}
+.masthead h1{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:44px;letter-spacing:-1px;line-height:1}
+.masthead h1 a{text-decoration:none;color:#0a0a0a}
+.masthead .tagline{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:15px;margin-top:8px}
+.masthead .tagline b{border-bottom:3px solid #FFD60A}
+nav{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1.5px solid #0a0a0a}
+nav .nav-inner{max-width:1100px;margin:0 auto;padding:12px 24px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-size:11px;font-weight:800;letter-spacing:2px}
+nav a{text-decoration:none}
+nav a.active{border-bottom:3px solid #FF2E93}
+.container{max-width:1100px;margin:0 auto;padding:24px 24px 48px}
+.section-label{margin:24px 0 8px;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;opacity:0.5}
+.section-title{font-family:'Playfair Display',Georgia,serif;font-size:32px;font-weight:900;letter-spacing:-1px;line-height:1;margin-bottom:8px;color:#0a0a0a;border-bottom:1.5px solid #0a0a0a;padding-bottom:12px}
+.section-title::before{content:"";display:block;width:32px;height:4px;background:#FF2E93;margin-bottom:10px}
+.section-intro{font-size:13px;line-height:1.6;opacity:0.75;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px;align-items:start}
+.card{border:1.5px solid #0a0a0a;border-radius:16px;overflow:hidden;text-decoration:none;display:block;background:#fff}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#111}
+.card.tall img{aspect-ratio:3/4;object-fit:cover;object-position:center 20%}
+.card.tall.romantico img{object-fit:contain;object-position:center center;background:#000}
+.card-info{padding:12px 14px}
+.card-title{font-weight:800;font-size:14px;margin-bottom:2px}
+.card-sub{font-size:12px;opacity:0.6;line-height:1.3}
+.badge{display:inline-block;background:#FF2E93;color:#fff;font-size:9px;font-weight:900;letter-spacing:1.5px;padding:4px 8px;border-radius:999px;margin-bottom:8px}
+.btn{display:inline-block;background:#0a0a0a;color:#fff;border-radius:999px;padding:9px 16px;font-size:10px;font-weight:900;letter-spacing:1px;margin-top:12px}
+footer{border-top:1.5px solid #0a0a0a;padding:24px;text-align:center;font-size:10px;letter-spacing:2px;margin-top:48px}
+@media(max-width:700px){.masthead h1{font-size:32px}.grid{grid-template-columns:1fr}.section-title{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="topbar-black">PANAMERA MEDIA CO • EL PANAMERA 2026</div>
+<div class="masthead">
+  <h1><a href="/">PANAMERA MEDIA CO</a></h1>
+  <div class="tagline">El deporte de Nueva York, <b>en tu idioma.™</b> — música y cine también.</div>
+</div>
+<nav><div class="nav-inner"><a href="/deportes">DEPORTES</a><a href="/musica" class="active">MÚSICA</a><a href="/cine">CINE</a><a href="/#sesiones">SESIONES EN VIVO</a><a href="/#javier">JAVIER MERA SEVILLA</a></div></nav>
+<div class="container">
+<div class="section-label">Panamera Media Co — New Music / Nueva Música</div>
+<div class="section-title">Música</div>
+<p class="section-intro">Nueva música, en tu idioma. Haz clic en LEER para ver la historia completa.</p>
+<div class="grid">
+ <a class="card tall" href="/menudo">
+   <img src="/menudo-1.png" alt="Menudo 50 años concierto - 50 años después, Menudo nos enseña a soñar otra vez" />
+   <div class="card-info">
+     <div><span class="badge">NEW • MENUDO 50 AÑOS</span></div>
+     <div class="card-title">Menudo 50 años concierto — Panamera Media Co</div>
+     <div class="card-sub">50 años después, Menudo nos enseña a soñar otra vez</div>
+     <div class="btn">LEER →</div>
+   </div>
+ </a>
+ <a class="card tall romantico" href="/romantico">
+   <img src="/romantico_candelario.png" alt="Romántico - Alex Eugenio - Candelario EP" />
+   <div class="card-info">
+     <div><span class="badge">NEW MUSIC • BOLERO PUNK</span></div>
+     <div class="card-title">Romántico — Alex Eugenio</div>
+     <div class="card-sub">Candelario EP • Out Now • El Romántico de la Perla</div>
+     <div class="btn">LEER →</div>
+   </div>
+ </a>
+ <a class="card tall" href="/silvana-estrada">
+   <img src="/thumb_1024_1.jpg" alt="Silvana Estrada - Photo: Jesus Soto Fuentes" />
+   <div class="card-info">
+     <div><span class="badge">BITACORA</span></div>
+     <div class="card-title">Silvana Estrada</div>
+     <div class="card-sub">La Nueva Voz de México No Grita, Susurra al Alma. Afinadora de Silencios.</div>
+     <div class="btn">LEER →</div>
+   </div>
+ </a>
+</div>
+<footer>
+ <div style="font-size:10px;letter-spacing:2px;opacity:0.5">PANAMERA MEDIA CO © 2026 — <a href="https://podcasts.apple.com/us/podcast/panamera-sesiones/id6790205633">Apple Podcast</a> • <a href="https://youtube.com/@panameramedia?si=hf0mOT_ff-5h3fqb">YouTube</a> • <a href="https://www.instagram.com/panameramediaco">@panameramediaco</a> • <a href="/contact" style="font-weight:800">CONTACT</a></div>
+</footer>
+</div>
+</body>
+</html>
